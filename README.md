@@ -11,6 +11,12 @@ Built and tested on Umbraco 19. It is for backoffice users, not for members of t
 
 The package is commercial: free on localhost, and with a licence key on other domains.
 
+## Demo video
+
+About a minute, without sound: click the picture to watch it.
+
+[![Watch the demo video of the two-factor login](video/poster.png)](video/demo.mp4)
+
 ## Set up
 
 **1. Install the package** and restart the site.
