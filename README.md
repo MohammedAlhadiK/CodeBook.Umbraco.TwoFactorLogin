@@ -13,9 +13,9 @@ The package is commercial: free on localhost, and with a licence key on other do
 
 ## Demo video
 
-About a minute, without sound: click the picture to watch it.
+About a minute, without sound. For full quality, [download the MP4](https://github.com/MohammedAlhadiK/CodeBook.Umbraco.TwoFactorLogin/raw/main/video/demo.mp4).
 
-[![Watch the demo video of the two-factor login](video/poster.png)](video/demo.mp4)
+![Demo video of the two-factor login](video/demo.webp)
 
 ## Set up
 
