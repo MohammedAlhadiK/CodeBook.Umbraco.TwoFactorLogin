@@ -1,0 +1,40 @@
+{
+  "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json",
+  "Title": "Two-factor login for the Umbraco backoffice",
+  "Description": "Adds two-factor login (2FA) to the Umbraco backoffice: after their password, people type a code from an app on their phone, such as Microsoft Authenticator or Google Authenticator. You install the package and it works, without writing code. People turn it on for themselves, or you require it for everyone: they then set it up while signing in. The setup screen is in English and Arabic. An administrator can disable it for someone who lost their phone. Every code works once. Commercial: free on localhost; other domains need a licence key.",
+  "Category": "Developer Tools",
+  "AlternateCategory": "Editor Tools",
+  "PackageType": "Package",
+  "LicenseTypes": [
+    "Subscription"
+  ],
+  "VersionDependencyMode": "SemVer",
+  "Tags": [
+    "two-factor",
+    "2fa",
+    "mfa",
+    "authenticator",
+    "login",
+    "security",
+    "backoffice"
+  ],
+  "AuthorDetails": {
+    "Name": "Code Book"
+  },
+  "DocumentationUrl": "https://github.com/MohammedAlhadiK/CodeBook.Umbraco.TwoFactorLogin#readme",
+  "IssueTrackerUrl": "https://github.com/MohammedAlhadiK/CodeBook.Umbraco.TwoFactorLogin/issues",
+  "Screenshots": [
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/MohammedAlhadiK/CodeBook.Umbraco.TwoFactorLogin/main/screenshots/01-setup.png",
+      "Caption": "The setup screen in English and Arabic"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/MohammedAlhadiK/CodeBook.Umbraco.TwoFactorLogin/main/screenshots/02-code.png",
+      "Caption": "Umbraco asks for the code after the password"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/MohammedAlhadiK/CodeBook.Umbraco.TwoFactorLogin/main/screenshots/03-required.png",
+      "Caption": "When you require it, people set it up right after their password"
+    }
+  ]
+}
