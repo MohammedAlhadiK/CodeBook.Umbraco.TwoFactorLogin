@@ -21,19 +21,19 @@
   "AuthorDetails": {
     "Name": "Code Book"
   },
-  "DocumentationUrl": "https://github.com/MohammedAlhadiK/CodeBook.Umbraco.TwoFactorLogin#readme",
-  "IssueTrackerUrl": "https://github.com/MohammedAlhadiK/CodeBook.Umbraco.TwoFactorLogin/issues",
+  "DocumentationUrl": "https://github.com/code-book-dev/CodeBook.Umbraco.TwoFactorLogin#readme",
+  "IssueTrackerUrl": "https://github.com/code-book-dev/CodeBook.Umbraco.TwoFactorLogin/issues",
   "Screenshots": [
     {
-      "ImageUrl": "https://raw.githubusercontent.com/MohammedAlhadiK/CodeBook.Umbraco.TwoFactorLogin/main/screenshots/01-setup.png",
+      "ImageUrl": "https://raw.githubusercontent.com/code-book-dev/CodeBook.Umbraco.TwoFactorLogin/main/screenshots/01-setup.png",
       "Caption": "The setup screen in English and Arabic"
     },
     {
-      "ImageUrl": "https://raw.githubusercontent.com/MohammedAlhadiK/CodeBook.Umbraco.TwoFactorLogin/main/screenshots/02-code.png",
+      "ImageUrl": "https://raw.githubusercontent.com/code-book-dev/CodeBook.Umbraco.TwoFactorLogin/main/screenshots/02-code.png",
       "Caption": "Umbraco asks for the code after the password"
     },
     {
-      "ImageUrl": "https://raw.githubusercontent.com/MohammedAlhadiK/CodeBook.Umbraco.TwoFactorLogin/main/screenshots/03-required.png",
+      "ImageUrl": "https://raw.githubusercontent.com/code-book-dev/CodeBook.Umbraco.TwoFactorLogin/main/screenshots/03-required.png",
       "Caption": "When you require it, people set it up right after their password"
     }
   ]
